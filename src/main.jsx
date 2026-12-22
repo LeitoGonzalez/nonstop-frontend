@@ -1,12 +1,7 @@
-import { createRoot } from "react-dom/client";
-import { BrowserRouter } from "react-router-dom";
-import { GoogleOAuthProvider } from "@react-oauth/google";
-import App from "./App";
-
-console.log(
-  "GOOGLE CLIENT ID:",
-  import.meta.env.VITE_GOOGLE_CLIENT_ID
-);
+import { createRoot } from "react-dom/client"
+import { BrowserRouter } from "react-router-dom"
+import { GoogleOAuthProvider } from "@react-oauth/google"
+import App from "./App"
 
 createRoot(document.getElementById("root")).render(
   <GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID}>
@@ -14,4 +9,4 @@ createRoot(document.getElementById("root")).render(
       <App />
     </BrowserRouter>
   </GoogleOAuthProvider>
-);
+)
